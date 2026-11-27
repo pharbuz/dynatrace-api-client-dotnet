@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Dynatrace.Api.Client.DependencyInjection</RootNamespace>
+    <IsAotCompatible>true</IsAotCompatible>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <EnablePackageValidation>true</EnablePackageValidation>
+    <!-- RS0026/RS0027 judge the shape of existing overloads with optional parameters; API tracking (RS0016/RS0017) stays on. -->
+    <NoWarn>$(NoWarn);RS0026;RS0027</NoWarn>
+    <PackageId>HRBN.$(AssemblyName)</PackageId>
+    <Description>Microsoft.Extensions.DependencyInjection registrations for Dynatrace.Api.Client, built on IHttpClientFactory, with keyed multi-tenant clients.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" PrivateAssets="all" IncludeAssets="runtime; build; native; contentfiles; analyzers; buildtransitive" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Http" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Dynatrace.Api.Client/Dynatrace.Api.Client.csproj" />
+  </ItemGroup>
+
+</Project>

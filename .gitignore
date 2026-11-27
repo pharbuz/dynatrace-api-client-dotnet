@@ -1,0 +1,25 @@
+# .NET build and test output
+[Bb]in/
+[Oo]bj/
+/artifacts/
+[Tt]est[Rr]esults/
+*.binlog
+
+# Generated NuGet packages
+*.nupkg
+*.snupkg
+
+# Rider and Visual Studio
+.idea/
+.vs/
+*.sln.iml
+*.suo
+*.user
+*.rsuser
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Work context
+work_context/

@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Dynatrace.Api.Client/Dynatrace.Api.Client.csproj" />
+  <Project Path="Dynatrace.Api.Client.DependencyInjection/Dynatrace.Api.Client.DependencyInjection.csproj" />
+  <Folder Name="/tests/">
+    <Project Path="tests/Dynatrace.Api.Client.AotSmoke/Dynatrace.Api.Client.AotSmoke.csproj" />
+    <Project Path="tests/Dynatrace.Api.Client.Tests/Dynatrace.Api.Client.Tests.csproj" />
+  </Folder>
+</Solution>

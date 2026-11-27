@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <PublishAot>true</PublishAot>
+    <TrimmerSingleWarn>false</TrimmerSingleWarn>
+    <IsPackable>false</IsPackable>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../Dynatrace.Api.Client/Dynatrace.Api.Client.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="../Dynatrace.Api.Client.Tests/Fixtures/Recorded/GET_api_config_v1_notifications_0d06c889-4cea-4b45-aefa-a277790e784d.json;../Dynatrace.Api.Client.Tests/Fixtures/Recorded/GET_api_v1_deployment_lambda_agent_latest.json;../Dynatrace.Api.Client.Tests/Fixtures/Recorded/GET_api_v2_problems_-1719139739592062093_1623004451641V2_8913ec9c57d7960.json"
+             Link="Fixtures/%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest"
+             CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

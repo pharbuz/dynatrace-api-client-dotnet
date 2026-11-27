@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "currentConfigurationVersions": [
+      "7.0.2"
+    ],
+    "configurationVersions": [],
+    "clusterVersion": "1.226.21.20210831-165523"
+  },
+  "id": "b1f379d9-98b4-4efe-be38-0289609c9295",
+  "displayName": "deployment_change_autoremediation",
+  "rules": [{
+      "severityLevel": "PERFORMANCE",
+      "tagFilter": {
+        "includeMode": "INCLUDE_ANY",
+        "tagFilters": [{
+          "context": "CONTEXTLESS",
+          "key": "Application",
+          "value": "Custom"
+        }]
+      },
+      "delayInMinutes": 25
+    },
+    {
+      "severityLevel": "AVAILABILITY",
+      "tagFilter": {
+        "includeMode": "NONE",
+        "tagFilters": []
+      },
+      "delayInMinutes": 0
+    }
+  ],
+  "managementZoneId": -6238974133282121422,
+  "mzId": "-6238974133282121422",
+  "eventTypeFilters": [{
+      "customEventFilter": {
+        "customTitleFilter": {
+          "enabled": true,
+          "value": "ERROR",
+          "operator": "CONTAINS",
+          "negate": false,
+          "caseInsensitive": false
+        }
+      }
+    },
+    {
+      "predefinedEventFilter": {
+        "eventType": "OSI_HIGH_CPU",
+        "negate": false
+      }
+    }
+  ]
+}
